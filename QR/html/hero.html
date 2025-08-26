@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hero - QR Menu Generator</title>
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+ <nav class="navbar">
+  <div class="logo">QR Menu</div>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="index.html#about">About</a></li>
+    <li><a href="index.html#contact">Contact</a></li>
+  </ul>
+</nav>
+
+    <!-- Hero / Home -->
+  <section id="home" class="hero">
+    <div class="container">
+      <h1>
+        <img src="https://cdn-icons-png.flaticon.com/512/1046/1046784.png" alt="menu icon">
+        QR Menu Generator
+      </h1>
+      <p class="subtitle">Upload your menu and instantly get a QR code to share with your customers.</p>
+
+      <form id="menuForm">
+        <label for="menuFile">Upload Menu File (PDF, Image, Doc):</label>
+        <input type="file" id="menuFile" accept=".pdf,.png,.jpg,.jpeg,.webp,.doc,.docx" required />
+
+        <button type="submit">Generate QR Code</button>
+      </form>
+
+      <div class="qr-box" id="qrBox" style="display:none;">
+        <h2>Your QR Code:</h2>
+        <div id="qrCode"></div>
+        <a id="downloadLink" download="menu-qr.png">⬇ Download QR</a>
+      </div>
+    </div>
+  </section>
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/qrcode/build/qrcode.min.js"></script>
+  <script src="/js/script.js"></script>
+</body>
+</html>
